@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Coca-Cola</title>
+</head>
+<body>
+    
+    <div class="container">
+    <H1 class="titulo">O Sabor que Marca Gerações</H1>
+    <p class="desc">O sabor clássico que atravessa gerações.
+Refrescante, marcante e perfeito para qualquer momento do seu dia.</p>
+    <a  class="btn-ver" href="#produtos">Ver Produtos</a>
+        
+  <!--inicio das mensagens (para eu não embolar)-->
+    <section class="cards">
+        <div class="card reveal">❄️ Super Refrescante</div>
+        <div class="card reveal">🥤 Sabor Original</div>
+        <div class="card reveal">🎉 Perfeita para qualquer momento</div>
+        
+        </div>
+    </section>
+    <section class="produtos" id="produtos" >
+        <h2 class="reveal">Nossos Produtos</h2>
+        <div class="produtos-grid">
+            <div class="produto">
+                <h3>Coca-Cola Original 1L</h3>
+                <p>O sabor clássico que o mundo ama.</p>
+                <a href="https://wa.me/5522999023944?text=Olá, quero comprar Coca-Cola">
+                <button>Comprar</button>
+                </a>
+            </div>
+            
+            <div class="produto">
+                <h3>Coca-Cola Zero 1L</h3>
+                <p>Todo o sabor da Coca sem açúcar.</p>
+             <a href="https://wa.me/5522999023944?text=Olá, quero comprar Coca-Cola">
+                <button>Comprar</button>
+                </a>
+            </div>
+            <div class="produto">
+                <h3>Coca-Cola Lata 350ml</h3>
+                <p>Perfeita para refrescar qualquer momento.</p>
+               <a href="https://wa.me/5522999023944?text=Olá, quero comprar Coca-Cola">
+                <button>Comprar</button>
+                </a>
+            </div>
+
+            </div>
+    </section>
+     
+<footer class="final reveal">© 2026 Desenvolvido por Cristiano Araújo | Projeto educacional de Front-End</footer>
+
+</body>
+<script>
+    function reveal (){
+        let reveals = document.querySelectorAll(".reveal");
+
+        for(let i = 0; i< reveals.length; i++){
+            let windowHeigth = window.innerHeight;
+            let elementTop = reveals[i].getBoundingClientRect().top;
+            let elementVisible = 100;
+
+            if(elementTop < windowHeigth - elementVisible){
+                reveals[i].classList.add("active");
+            }
+        }
+    }
+    window.addEventListener("scroll", reveal);
+    reveal();
+</script>
+
+</html>
